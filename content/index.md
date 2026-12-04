@@ -8,6 +8,8 @@ Open a book to see its ideas listed under **Backlinks**, or open the full graph 
 
 ## Books
 
+- [[Blockers]] · Michael Lewis, 2026
+- [[Ego Is the Enemy]] · Ryan Holiday, 2016
 - [[Micromotives and Macrobehavior]] · Thomas C. Schelling, 1978
 - [[American Government 101]] · Kathleen Sears, 2018
 - [[Harry Potter and the Half-Blood Prince]] · J.K. Rowling, 2005
