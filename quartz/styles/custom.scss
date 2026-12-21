@@ -1,3 +1,225 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Phone-only tweaks. Everything lives inside this one media query (screens up to 800px wide),
+// so the tablet and desktop layouts are untouched.
+@media all and ($mobile) {
+  // --- Header: one compact row that stays at the top while scrolling ---
+  .page > #quartz-body {
+    .sidebar.left:has(.explorer) {
+      top: 0;
+      z-index: 10;
+      gap: 0.25rem;
+      margin: 0 -1rem;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid var(--lightgray);
+    }
+
+    .page-header {
+      margin-top: 1.25rem;
+    }
+
+    .page-title {
+      font-size: 1.3rem;
+      white-space: nowrap;
+    }
+  }
+
+  // Search shrinks to an icon button; it still opens the full search screen.
+  .search {
+    min-width: 0;
+
+    > .search-button {
+      justify-content: center;
+      width: 2.5rem;
+      height: 2.5rem;
+      padding: 0;
+      border: none;
+
+      > p {
+        display: none;
+      }
+
+      svg {
+        width: 20px;
+        margin: 0;
+      }
+    }
+
+    > .search-container > .search-space {
+      margin-top: 4.5rem;
+    }
+  }
+
+  // Reader mode only hides the side panels, which a phone doesn't have.
+  .sidebar.left .flex-component > div:has(> .readermode) {
+    display: none;
+  }
+
+  .sidebar.left .darkmode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  // --- Menu: starts below the header, with finger-sized rows ---
+  .explorer {
+    .explorer-content {
+      padding: 4rem 1.25rem 2rem;
+    }
+
+    .explorer-content ul li > a {
+      display: block;
+      padding: 0.35rem 0;
+      line-height: 1.4;
+    }
+
+    .folder-container {
+      padding: 0.35rem 0;
+    }
+  }
+
+  // --- Lists: less indent, more room between lines you tap ---
+  .page article {
+    ul,
+    ol {
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+  }
+
+  // --- Backlinks and graph: full width and stacked, ideas first, nothing cut off ---
+  .page > #quartz-body .sidebar.right {
+    flex-direction: column;
+    gap: 1.5rem;
+
+    > * {
+      flex: none;
+      width: 100%;
+      max-height: none;
+    }
+
+    .backlinks {
+      order: -1;
+
+      ul.overflow {
+        max-height: none;
+        overflow: visible;
+        mask-image: none;
+      }
+
+      li:not(.overflow-end) {
+        padding: 0.4rem 0;
+        border-bottom: 1px solid var(--lightgray);
+
+        &:nth-last-child(2) {
+          border-bottom: none;
+        }
+      }
+    }
+  }
+
+  // --- Folder pages: title on its own line, date underneath ---
+  li.section-li {
+    margin-bottom: 0;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--lightgray);
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    > .section {
+      display: flex;
+      flex-direction: column-reverse;
+
+      > .desc > h3 {
+        margin: 0;
+      }
+
+      > .meta {
+        margin: 0;
+        font-size: 0.85rem;
+
+        &:empty {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .page article ul.section-ul,
+  ul.section-ul {
+    margin-top: 1rem;
+    padding-left: 0;
+  }
+
+  .bases-view-tabs {
+    margin-top: 0.75rem;
+  }
+
+  // --- Library: each table row becomes a title with its details underneath ---
+  .bases-table {
+    display: block;
+    border: none;
+    border-radius: 0;
+
+    thead,
+    tbody {
+      display: block;
+    }
+
+    tr {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 0.9rem;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--lightgray);
+    }
+
+    th,
+    td {
+      padding: 0;
+      border: none;
+      line-height: 1.5;
+    }
+
+    // Tapping a heading still sorts.
+    thead th {
+      position: relative;
+      padding-right: 1.1rem;
+
+      .bases-table-header-sort {
+        right: 0;
+      }
+    }
+
+    td {
+      color: color-mix(in srgb, var(--darkgray) 75%, var(--light));
+      font-size: 0.85rem;
+
+      * {
+        color: inherit;
+        font-size: inherit;
+      }
+
+      a {
+        padding: 0;
+        background: none;
+      }
+
+      &:first-child {
+        flex: 0 0 100%;
+        font-size: 1rem;
+
+        a {
+          color: var(--secondary);
+        }
+      }
+    }
+  }
+}
