@@ -2,7 +2,7 @@
 type: book
 author: William Glasser
 year: 1965
-consumed: 2026-07-06
+consumed: 2026-06-24
 tags:
   - source
 ---

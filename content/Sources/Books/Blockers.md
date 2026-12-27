@@ -2,7 +2,7 @@
 type: book
 author: Michael Lewis
 year: 2026
-consumed: 2026-12-04
+consumed: 2026-11-28
 tags:
   - source
 ---

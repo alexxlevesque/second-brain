@@ -2,7 +2,7 @@
 type: book
 author: James Clear
 year: 2018
-consumed: 2026-07-06
+consumed: 2023-01-01
 tags:
   - source
 ---

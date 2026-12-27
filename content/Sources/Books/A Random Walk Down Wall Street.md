@@ -2,7 +2,7 @@
 type: book
 author: Burton G. Malkiel
 year: 1973
-consumed: 2026-10-26
+consumed: 2026-10-20
 tags:
   - source
 ---

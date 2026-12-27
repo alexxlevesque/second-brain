@@ -2,7 +2,7 @@
 type: book
 author: Malcolm Gladwell
 year: 2005
-consumed: 2026-08-24
+consumed: 2026-08-23
 tags:
   - source
 ---

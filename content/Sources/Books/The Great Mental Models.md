@@ -2,7 +2,7 @@
 type: book
 author: Shane Parrish
 year: 2019
-consumed: 2026-07-28
+consumed: 2026-07-01
 tags:
   - source
 ---

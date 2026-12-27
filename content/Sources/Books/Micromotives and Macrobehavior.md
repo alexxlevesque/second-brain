@@ -2,7 +2,7 @@
 type: book
 author: Thomas C. Schelling
 year: 1978
-consumed: 2026-11-22
+consumed: 2026-11-15
 tags:
   - source
 ---

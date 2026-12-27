@@ -2,7 +2,7 @@
 type: book
 author: Nassim Nicholas Taleb
 year: 2001
-consumed: 2026-11-08
+consumed: 2026-11-01
 tags:
   - source
 ---

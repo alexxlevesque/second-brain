@@ -2,7 +2,7 @@
 type: book
 author: Joseph Wang
 year: 2021
-consumed: 2026-07-06
+consumed: 2026-07-25
 tags:
   - source
 ---

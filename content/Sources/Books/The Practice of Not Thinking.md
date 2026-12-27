@@ -2,7 +2,7 @@
 type: book
 author: Ryunosuke Koike
 year: 2010
-consumed: 2026-07-06
+consumed: 2026-07-25
 tags:
   - source
 ---

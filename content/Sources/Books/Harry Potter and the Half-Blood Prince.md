@@ -2,7 +2,7 @@
 type: book
 author: J.K. Rowling
 year: 2005
-consumed: 2026-11-13
+consumed: 2026-11-12
 tags:
   - source
 ---

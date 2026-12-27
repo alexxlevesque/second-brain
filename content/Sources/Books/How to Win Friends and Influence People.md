@@ -2,7 +2,7 @@
 type: book
 author: Dale Carnegie
 year: 1936
-consumed: 2026-10-14
+consumed: 2026-10-12
 tags:
   - source
 ---
