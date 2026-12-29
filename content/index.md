@@ -8,6 +8,7 @@ Open a book to see its ideas listed under **Backlinks**, or open the full graph 
 
 ## Books
 
+- [[The Hobbit]] · J. R. R. Tolkien, 1937
 - [[The Prince]] · Niccolò Machiavelli, 1532
 - [[Harry Potter and the Deathly Hallows]] · J.K. Rowling, 2007
 - [[The Heavenly Christmas Tree]] · Fyodor Dostoevsky, 1876
