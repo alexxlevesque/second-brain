@@ -13,3 +13,5 @@ Remember, there is no other way.
 Of course, you can make someone want to give you his watch by sticking a revolver in his ribs. YOU can make your employees give you cooperation—until your back is turned—by threatening to fire them. You can make a child do what you want it to do by a whip or a threat. But these crude methods have sharply undesirable repercussions.
 
 The only way I can get you to do anything is by giving you what you want.
+
+**Related:** [[It is safer to be feared than loved]]

@@ -8,6 +8,7 @@ Open a book to see its ideas listed under **Backlinks**, or open the full graph 
 
 ## Books
 
+- [[The Prince]] · Niccolò Machiavelli, 1532
 - [[Harry Potter and the Deathly Hallows]] · J.K. Rowling, 2007
 - [[The Heavenly Christmas Tree]] · Fyodor Dostoevsky, 1876
 - [[The Little Match Girl]] · Hans Christian Andersen, 1845
